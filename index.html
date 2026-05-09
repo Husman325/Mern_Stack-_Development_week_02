@@ -1,0 +1,493 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern Apple Neon Portfolio</title>
+
+  <!-- FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- ICONS -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+    <!-- TOP NOTIFICATION -->
+
+<div class="toast" id="toast">
+
+  <i class="fa-solid fa-circle-check"></i>
+
+  <span id="toastText">
+    Message Sent Successfully
+  </span>
+
+</div>
+
+  <!-- BACKGROUND BLURS -->
+  <div class="blur blur1"></div>
+  <div class="blur blur2"></div>
+  <div class="blur blur3"></div>
+
+  <!-- NAVBAR -->
+  <header class="header">
+
+    <nav class="navbar container">
+
+      <div class="logo">
+
+        <div class="logo-icon">
+          <i class="fa-solid fa-bolt"></i>
+        </div>
+
+        <div>
+          <h2>USMAN DEVELOPER</h2>
+          <p>UI UX Designer</p>
+        </div>
+
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+
+        <li><a href="#Home">Home</a></li>
+        <li><a href="#About">About</a></li>
+        <li><a href="#Services">Services</a></li>
+        <li><a href="#Projects">Projects</a></li>
+        <li><a href="#Contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-buttons">
+
+        <button id="themeBtn" class="theme-btn">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <button class="hire-btn">
+          Contact Me
+          <span>→</span>
+        </button>
+
+        <button class="menu-btn" id="menuBtn">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+      </div>
+
+    </nav>
+
+  </header>
+
+  <!-- HERO -->
+  <section class="hero container" id="Home">
+
+    <!-- LEFT -->
+    <div class="hero-left">
+
+      <p class="small-title">Top Rated Designer</p>
+
+      <h1>
+        Crafting User-Centric
+        <span>UI Designs</span>
+      </h1>
+
+      <p class="hero-text">
+
+        Premium futuristic website with Apple-style layout,
+        glassmorphism cards, neon effects, responsive sections
+        and interactive animations.
+
+      </p>
+
+      <div class="hero-buttons">
+
+        <button class="primary-btn">
+          View Portfolio
+        </button>
+
+        <button class="secondary-btn" id="alertBtn">
+          Hire Me
+        </button>
+
+      </div>
+
+      <div class="client-row">
+
+        <div class="clients">
+
+          <img src="https://randomuser.me/api/portraits/men/32.jpg">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg">
+          <img src="https://randomuser.me/api/portraits/men/11.jpg">
+
+        </div>
+
+        <p>120+ Satisfied Clients</p>
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="hero-right">
+
+      <div class="hero-image-box">
+
+        <img
+          src="Images/my prof pic.jpeg"
+          alt="USMAN"
+        />
+
+      </div>
+
+      <!-- FLOATING CARDS -->
+
+      <div class="floating-card card1">
+
+        <div class="card-icon">
+          <i class="fa-solid fa-circle-check"></i>
+        </div>
+
+        <div>
+          <h4>UI Audit</h4>
+          <p>$100 Monthly</p>
+        </div>
+
+      </div>
+
+      <div class="floating-card card2">
+
+        <div class="card-icon">
+          <i class="fa-solid fa-star"></i>
+        </div>
+
+        <div>
+          <h4>Premium Rate</h4>
+          <p>$72.5 / Month</p>
+        </div>
+
+      </div>
+
+      <div class="floating-card card3">
+
+        <div class="card-icon">
+          <i class="fa-solid fa-percent"></i>
+        </div>
+
+        <div>
+          <h4>Discount</h4>
+          <p>18% First Pay</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+  <!-- READ MORE SECTION -->
+
+<section class="read-more-section container">
+  <div class="read-more-box">
+
+    <h2>
+      Why Choose Me?
+    </h2>
+
+    <p>
+
+      I create premium responsive websites
+      with futuristic modern UI design,
+      smooth animations and interactive
+      user experiences.
+
+    </p>
+
+    <div
+      class="extra-text"
+      id="extraText"
+    >
+
+      <p>
+
+        My websites are optimized for
+        mobile devices, tablets and desktops.
+        I also focus on clean code,
+        performance optimization and
+        premium frontend aesthetics.
+      </p>
+    </div>
+    <button id="readMoreBtn">
+      Read More
+    </button>
+
+  </div>
+
+</section>
+
+  <!-- ABOUT -->
+  <section class="about container" id="About">
+
+    <div class="about-card">
+
+      <div class="experience-circle">
+
+        <h2>2+</h2>
+
+      </div>
+
+      <h3>
+        Years of
+        Experience
+      </h3>
+
+    </div>
+
+    <div class="about-content">
+
+      <p class="small-title">About Me</p>
+
+      <h2>
+        Designing delightful
+        user experiences
+      </h2>
+
+      <p>
+
+        I create premium modern responsive websites with
+        futuristic interfaces, smooth animations,
+        glassmorphism effects and pixel-perfect layouts.
+
+      </p>
+
+      <div class="features">
+
+        <div>
+          <i class="fa-solid fa-circle-check"></i>
+          Expert in UI
+        </div>
+
+        <div>
+          <i class="fa-solid fa-circle-check"></i>
+          Wireframing
+        </div>
+
+        <div>
+          <i class="fa-solid fa-circle-check"></i>
+          Responsive Design
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services container" id="Services">
+
+    <div class="section-heading">
+
+      <p>Services</p>
+      <h2>Premium Features</h2>
+
+    </div>
+
+    <div class="service-grid">
+
+      <div class="service-card">
+
+        <i class="fa-solid fa-code"></i>
+
+        <h3>Web Development</h3>
+
+        <p>
+          Pixel perfect responsive websites with modern UI.
+        </p>
+
+      </div>
+
+      <div class="service-card">
+
+        <i class="fa-solid fa-mobile-screen"></i>
+
+        <h3>Responsive Design</h3>
+
+        <p>
+          Perfectly adjusted layouts for all devices.
+        </p>
+
+      </div>
+
+      <div class="service-card">
+
+        <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+        <h3>Modern UI UX</h3>
+
+        <p>
+          Apple style premium interfaces with neon effects.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+  <!-- PROJECTS -->
+
+<section class="projects container" id="projects">
+
+  <div class="section-heading">
+
+    <p>Portfolio</p>
+
+    <h2>Latest Projects</h2>
+
+  </div>
+
+  <div class="service-grid">
+
+    <div class="service-card">
+
+      <i class="fa-solid fa-laptop-code"></i>
+
+      <h3>Portfolio Website</h3>
+
+      <p>
+        Modern responsive portfolio design.
+      </p>
+
+    </div>
+
+    <div class="service-card">
+
+      <i class="fa-solid fa-layer-group"></i>
+
+      <h3>Dashboard UI</h3>
+
+      <p>
+        Interactive admin dashboard interface.
+      </p>
+
+    </div>
+
+    <div class="service-card">
+
+      <i class="fa-solid fa-mobile"></i>
+
+      <h3>Mobile App UI</h3>
+
+      <p>
+        Apple style modern mobile interface.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+  <!-- COUNTER SECTION -->
+
+<section class="counter-section container">
+
+  <div class="section-heading">
+
+    <p>Statistics</p>
+
+    <h2>My Achievements</h2>
+
+  </div>
+
+  <div class="counter-grid">
+
+    <div class="counter-card">
+
+      <h1 id="projectCount">
+        0
+      </h1>
+
+      <p>Projects</p>
+
+    </div>
+
+    <div class="counter-card">
+
+      <h1 id="clientCount">
+        0
+      </h1>
+
+      <p>Clients</p>
+
+    </div>
+
+    <div class="counter-card">
+
+      <h1 id="experienceCount">
+        0
+      </h1>
+
+      <p>Years Experience</p>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- CONTACT -->
+  <section class="contact container" id="Contact">
+
+    <div class="section-heading">
+
+      <p>Contact</p>
+      <h2>Let's Work Together</h2>
+
+    </div>
+
+    <form id="contactForm">
+      <input
+        type="text"
+        id="name"
+        placeholder="Enter your name"
+      >
+      <input
+        type="email"
+        id="email"
+        placeholder="Enter your email"
+      >
+      <textarea
+        id="message"
+        rows="5"
+        placeholder="Enter message"
+      ></textarea>
+      <button type="submit">
+        Send Message
+      </button>
+
+      <p id="formMsg"></p>
+
+    </form>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <p>
+      © 2026 USMAN DEVELOPER | ALL RIGHTS ARE RESERVED 
+    </p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
